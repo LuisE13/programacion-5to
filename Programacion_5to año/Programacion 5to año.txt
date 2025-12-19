@@ -1,0 +1,265 @@
+1) Inversión con interés anual
+
+Datos:
+
+Capital inicial
+
+Interés anual (en %)
+
+Cantidad de años
+
+Cálculos:
+
+Convertir el interés a decimal
+→ interés_decimal = interés / 100
+
+Para cada año:
+
+capital = capital + (capital × interés_decimal)
+
+Mostrar el capital obtenido al final de cada año
+
+
+
+2) Contar números negativos
+
+Datos:
+
+Cantidad de números a ingresar
+
+Cálculos:
+
+Inicializar un contador de negativos en 0
+
+Por cada número ingresado:
+
+Si el número < 0 → sumar 1 al contador
+
+Al final, mostrar cuántos negativos hubo
+
+
+
+3) Repetir hasta ingresar un número negativo
+
+Datos:
+
+Números ingresados por el usuario
+
+Cálculos:
+
+Leer números uno por uno
+
+Verificar:
+
+Si el número es negativo → terminar
+
+Al finalizar:
+
+Mostrar el mensaje indicando que el ciclo terminó
+
+Mostrar el número negativo ingresado
+
+(No hay operaciones matemáticas, solo comparación)
+
+
+
+4) Adivinar número aleatorio
+
+Datos:
+
+Número secreto entre 1 y 10
+
+Intentos del usuario
+
+Cálculos:
+
+Contar cantidad de intentos
+
+En cada intento:
+
+Comparar número ingresado con el secreto
+
+Si es mayor → avisar
+
+Si es menor → avisar
+
+Cuando acierta:
+
+Mostrar el número secreto
+
+Mostrar cuántos intentos necesitó
+
+
+
+5) Buscar número en un vector
+
+Datos:
+
+Vector V con N elementos
+
+Número a buscar
+
+Cálculos:
+
+Recorrer el vector posición por posición
+
+Comparar cada elemento con el número buscado
+
+Si coincide:
+
+Mostrar la posición donde se encontró
+
+Si termina el recorrido sin encontrarlo:
+
+Mostrar “NO”
+
+
+
+6) Operaciones con vectores A y B
+
+Datos:
+
+Dos vectores A y B con N elementos
+
+A y B) Ordenamiento
+
+Cálculos:
+
+Comparar elementos entre sí
+
+Intercambiar posiciones según:
+
+Descendente: de mayor a menor
+
+Ascendente: de menor a mayor
+
+(No es una fórmula, es comparación y orden)
+
+C) Suma de vectores
+
+Cálculos:
+
+Para cada posición i:
+
+C[i] = A[i] + B[i]
+
+Mostrar el vector C completo
+
+
+
+7) Notas de 30 alumnos
+
+Datos:
+
+3 notas por alumno
+
+Cálculos:
+
+Promedio = (nota1 + nota2 + nota3) / 3
+
+Condición:
+
+Si promedio ≥ 7 → aprobado
+
+Si promedio < 7 → desaprobado
+
+b) Promedio de aprobados
+
+Sumar promedios de alumnos aprobados
+
+Dividir por cantidad de aprobados
+
+c) Promedio de desaprobados
+
+Sumar promedios de alumnos desaprobados
+
+Dividir por cantidad de desaprobados
+
+
+
+8) Sueldos de empleados
+
+Datos:
+
+Sueldo de cada empleado
+
+Cálculos individuales:
+
+Si sueldo < 1.500.000:
+
+Bono = sueldo × 0.10
+
+Sueldo final = sueldo + bono
+
+Si sueldo ≥ 1.500.000:
+
+Descuento = sueldo × 0.05
+
+Sueldo final = sueldo − descuento
+
+Totales:
+
+Total bonos = suma de todos los bonos
+
+Total descuentos = suma de todos los descuentos
+
+Total sueldos = suma de todos los sueldos finales
+
+Promedios:
+
+Promedio = suma / cantidad
+
+Separar empleados según cobren menos o más de 1.500.000
+
+
+
+
+9) Operaciones con matrices
+
+Datos:
+
+Dos matrices cuadradas N × N
+
+a) Suma
+
+Para cada posición (i, j):
+
+Resultado[i][j] = N[i][j] + M[i][j]
+
+b) Multiplicación
+
+Para cada posición (i, j):
+
+Multiplicar fila de la primera matriz por columna de la segunda
+
+Sumar los productos
+
+
+
+10) Ventas de sucursales
+
+Datos:
+
+Matriz N × 12 (sucursales × meses)
+
+a) Total de ventas
+
+Sumar todos los valores de la matriz
+
+b) Total por sucursal
+
+Para cada fila:
+
+Sumar los 12 meses
+
+c) Sucursal que más vendió
+
+Comparar los totales de cada sucursal
+
+Quedarse con el mayor
+
+d) Mes que menos vendió
+
+Sumar ventas de cada columna (mes)
+
+Buscar el mes con menor total
